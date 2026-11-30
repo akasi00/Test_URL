@@ -1,5 +1,56 @@
 service_name,keywords,cancel_url
 Netflix,"netflix,ネットフリックス",https://www.netflix.com/youraccount
 Spotify,"spotify,スポティファイ",https://www.spotify.com/jp/account/overview/
-Amazon Prime,"amazon prime,プライム",https://www.amazon.co.jp/mc/manage
-YouTube Premium,"youtube premium,ユーチューブ",https://www.youtube.com/paid_memberships
+Amazon Prime,"amazon prime,プライム,アマゾンプライム,amazon.co.jp",https://www.amazon.co.jp/mc/manage
+YouTube Premium,"youtube premium,ユーチューブ,youtube",https://www.youtube.com/paid_memberships
+Disney+,"disney+,ディズニープラス,disneyplus",https://www.disneyplus.com/account
+U-NEXT,"u-next,ユーネクスト,unext",https://account.unext.jp/
+Hulu,"hulu,フールー",https://www.hulu.jp/account
+ABEMAプレミアム,"abema,アベマ,abemaプレミアム",https://abema.tv/settings/subscription
+DMM TV,"dmm tv,dmmプレミアム,dmm",https://accounts.dmm.com/service/login/password/
+FODプレミアム,"fod,fodプレミアム,フジテレビ",https://fod.fujitv.co.jp/mypage/
+Lemino,"lemino,レミノ,dtv",https://lemino.docomo.ne.jp/mypage
+DAZN,"dazn,ダゾーン",https://www.dazn.com/myaccount/subscription
+Apple Music,"apple music,アップルミュージック",https://support.apple.com/ja-jp/118428
+Amazon Music Unlimited,"amazon music,アマゾンミュージック",https://www.amazon.co.jp/music/settings
+LINE MUSIC,"line music,ラインミュージック",https://music.line.me/webapp/my/settings
+AWA,"awa,アワ",https://s.awa.fm/setting/plan
+radikoプレミアム,"radiko,ラジコ",https://radiko.jp/rg/premium/
+Audible,"audible,オーディブル",https://www.audible.co.jp/account/overview
+Kindle Unlimited,"kindle unlimited,キンドルアンリミテッド,kindle",https://www.amazon.co.jp/kindle-dbs/hz/my-items
+楽天マガジン,"楽天マガジン,rakuten magazine",https://magazine.rakuten.co.jp/mypage/
+dマガジン,"dマガジン,dmagazine",https://dmagazine.docomo.ne.jp/mypage/
+コミックシーモア,"コミックシーモア,cmoa",https://www.cmoa.jp/mypage/
+ChatGPT Plus,"chatgpt,openai,chatgpt plus",https://chatgpt.com/#settings/Subscription
+Claude Pro,"claude,anthropic,claude pro",https://claude.ai/settings/billing
+Gemini Advanced,"gemini,google one,google ai",https://one.google.com/settings
+Perplexity Pro,"perplexity,パープレキシティ",https://www.perplexity.ai/settings/account
+Midjourney,"midjourney,ミッドジャーニー",https://www.midjourney.com/account
+GitHub Copilot,"github copilot,github",https://github.com/settings/billing/summary
+Adobe Creative Cloud,"adobe,アドビ,creative cloud,photoshop,illustrator",https://account.adobe.com/plans
+Microsoft 365,"microsoft 365,office 365,マイクロソフト,onedrive",https://account.microsoft.com/services
+Google One,"google one,グーグルワン",https://one.google.com/settings
+iCloud+,"icloud,icloud+,アップル",https://support.apple.com/ja-jp/118428
+Dropbox,"dropbox,ドロップボックス",https://www.dropbox.com/account/plan
+Notion,"notion,ノーション",https://www.notion.so/my-account
+Canva Pro,"canva,キャンバ",https://www.canva.com/settings/billing-and-plans
+Zoom,"zoom,ズーム",https://zoom.us/billing
+1Password,"1password,ワンパスワード",https://my.1password.com/billing
+PlayStation Plus,"playstation plus,ps plus,プレイステーション,sony",https://www.playstation.com/ja-jp/support/store/cancel-ps-store-subscription/
+Nintendo Switch Online,"nintendo switch online,ニンテンドースイッチ,任天堂,nintendo",https://ec.nintendo.com/my/membership
+Xbox Game Pass,"xbox game pass,xbox,game pass",https://account.microsoft.com/services
+Steam,"steam,スチーム",https://store.steampowered.com/account/subscriptions/
+ニコニコプレミアム,"ニコニコ,niconico,ニコニコ動画",https://account.nicovideo.jp/my/premium
+pixivプレミアム,"pixiv,ピクシブ",https://www.pixiv.net/premium/manage
+X Premium,"x premium,twitter,x corp",https://x.com/settings/manage_subscription
+LINEスタンプ プレミアム,"lineスタンプ,line store",https://store.line.me/mypage/
+LYPプレミアム,"lypプレミアム,yahoo!プレミアム,paypay",https://premium.yahoo.co.jp/
+楽天モバイル,"楽天モバイル,rakuten mobile",https://portal.mobile.rakuten.co.jp/
+ahamo,"ahamo,アハモ",https://ahamo.com/
+povo,"povo,ポヴォ",https://povo.jp/
+LINEMO,"linemo,ラインモ",https://www.linemo.jp/
+chocoZAP,"chocozap,チョコザップ,rizap",https://chocozap.jp/
+マネーフォワード ME,"マネーフォワード,money forward",https://moneyforward.com/settings
+Zaim,"zaim,ザイム",https://zaim.net/settings
+クックパッド,"クックパッド,cookpad",https://cookpad.com/my_page
+食べログ,"食べログ,tabelog",https://tabelog.com/mypage/
